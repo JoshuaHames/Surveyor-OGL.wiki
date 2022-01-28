@@ -3,7 +3,7 @@
 ## This project is Archived (2022)
 This project has not been updated in a while. I learned a huge amount about graphics programming and java while working on Surveyor. However, the biggest lessons I learned where organization and goal setting. I've considered removing this project from my GitHub, as I don't believe it fully represents my current skills as a programmer. I am leaving it up because I believe it DOES represent my ability to learn, and my tenacity to understand complex topics. 
 
-##If you came from my Resume (2022)
+## If you came from my Resume (2022)
 Thank you for taking the time to view my project! I spent nearly a 1000 hours studying and practicing all the concepts necessary to create it. Surveyor started as a learning tool, I was determined to understand 3D graphics and the underlaying mechanics that went into creating videogames. I decided to create a 3D rendering engine starting with Java and OpenGL. There was never a specific goal for function, however there are many concepts I implemented for practice. Such as: Dynamic colored lighting(GLSL shaders), file loading and writing, and random generation. I hope this project convinces you that I'm capable and determined to learn new things. Thanks for your time.
 
 ### What is this?
