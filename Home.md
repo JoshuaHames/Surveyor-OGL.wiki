@@ -1,7 +1,13 @@
 # Surveyor-OGL
 
+## This project is Archived (2022)
+This project has not been updated in a while. I learned a huge amount about graphics programming and java while working on Surveyor. However, the biggest lessons I learned where organization and goal setting. I've considered removing this project from my GitHub, as I don't believe it fully represents my current skills as a programmer. I am leaving it up because I believe it DOES represent my ability to learn, and my tenacity to understand complex topics. 
+
+##If you came from my Resume (2022)
+Thank you for taking the time to view my project! I spent nearly a 1000 hours studying and practicing all the concepts necessary to create it. Surveyor started as a learning tool, I was determined to understand 3D graphics and the underlaying mechanics that went into creating videogames. I decided to create a 3D rendering engine starting with Java and OpenGL. There was never a specific goal for function, however there are many concepts I implemented for practice. Such as: Dynamic colored lighting(GLSL shaders), file loading and writing, and random generation. I hope this project convinces you that I'm capable and determined to learn new things. Thanks for your time.
+
 ### What is this?
-Surveyor-OGL is a 3D model creation utility built using OpenGL in LWJGL.
+Surveyor-OGL is a 3D model creation utility built using OpenGL in Java.
 
 Surveyor's current main function is to take black and white height maps of a set dimension (256x256 Pixels) and transform them into intractable 3D Models within the program, while also exporting the model in the Wavefront OBJ format to be used in other applications.
 
@@ -17,7 +23,3 @@ Currently, the OBJ file is created and dumped directly into the project folder, 
 ### Whats next?
 I have a great deal of things planned for Surveyor, originally the project was meant to explore 3D graphics concepts and the mechanics behind creating games and other applications. I Intended to continue using it as a learning tool, however I have decided to gear that focus towards making a more usable end product. I will be creating a TODO list with feature ideas that will be added to the WIKI soon.
 
-## If you've came here from my Resume
-Thank you for taking the time to view my project! I've spent nearly a 1000 hours studying and practicing all the concepts necessary to create it. I cannot take full credit for everything, I've read and followed many different guides,tutorials, and books, and used concepts and examples from other projects. I **can** promise however, that at one point or another, my fingers pressed the keys to write every character, every line of code. In an effort to learn as much as I can, I make a habit out of writing everything myself over copy/pasting.
-
-I'm confident to say that Surveyor-OGL is a great representation of my understanding of Object Oriented Programming, the Modern Graphics Pipeline, the Java Programming Language, and a plethora of programming concepts. Thank you for your consideration!
